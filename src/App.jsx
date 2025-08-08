@@ -9,7 +9,7 @@ export default function App() {
 
             <div className="fixed inset-0 flex items-center justify-center m-20">
                 <div className="animated-border-box-glow rounded-[7px] z-0 absolute w-fit h-fit overflow-hidden m-10"></div>
-                <div className="animated-border-box rounded-[10px] z-0 absolute w-fit h-fit overflow-hidden p-14 md:p-20">
+                <div className="animated-border-box rounded-[10px] z-0 absolute w-fit h-fit overflow-hidden p-14 md:p-20 lg:p-30">
                     <div className="flex flex-col items-center justify-center gap-14 md:gap-30">
                         <img
                             src="/logo-valoo.svg"
