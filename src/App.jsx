@@ -14,7 +14,7 @@ export default function App() {
                         <img
                             src="/logo-valoo.svg"
                             alt="Logo de Valoo"
-                            className="w-60 md:w-80 h-auto"
+                            className="w-60 md:w-60 h-auto"
                         />
 
                         <div class="flex flex-col items-center justify-center gap-8">
