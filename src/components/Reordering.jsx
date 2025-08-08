@@ -51,14 +51,14 @@ const container = {
     display: "flex",
     flexWrap: "wrap",
     gap: 10,
-    width: 150,
+    width: 120,
     flexDirection: "row",
     justifyContent: "center",
     alignItems: "center",
 };
 
 const item = {
-    width: 50,
-    height: 50,
-    borderRadius: "6px",
+    width: 40,
+    height: 40,
+    borderRadius: "5px",
 };

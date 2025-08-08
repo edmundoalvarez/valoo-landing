@@ -7,18 +7,18 @@ export default function App() {
             {/* h1 oculto visualmente pero accesible para screen readers */}
             <h1 className="sr-only">Valoo</h1>
 
-            <div className="fixed inset-0 flex items-center justify-center">
-                <div className="animated-border-box-glow rounded-[7px] z-0 absolute w-fit h-fit overflow-hidden"></div>
-                <div className="animated-border-box rounded-[10px] z-0 absolute w-fit h-fit overflow-hidden p-20">
-                    <div className="flex flex-col items-center justify-center gap-20">
+            <div className="fixed inset-0 flex items-center justify-center m-20">
+                <div className="animated-border-box-glow rounded-[7px] z-0 absolute w-fit h-fit overflow-hidden m-10"></div>
+                <div className="animated-border-box rounded-[10px] z-0 absolute w-fit h-fit overflow-hidden p-10 md:p-20">
+                    <div className="flex flex-col items-center justify-center gap-30">
                         <img
                             src="/logo-valoo.svg"
                             alt="Logo de Valoo"
-                            className="w-80 h-auto"
+                            className="w-50 md:w-80 h-auto"
                         />
 
                         <div class="flex flex-col items-center justify-center gap-8">
-                            <h2 className="text-4xl font-bold text-white">
+                            <h2 className="text-3xl md:text-4xl font-bold text-white">
                                 Próximamente
                             </h2>
                             <Reordering />
